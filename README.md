@@ -1,20 +1,30 @@
 <div align="center">
-  <img src="./malki-achraf.png" alt="Achraf Malki" width="90" />
+  <img src="./malki-achraf.png" alt="Achraf Malki" width="100" />
   <h1>Achraf Malki</h1>
   <p><strong>Software Engineer &amp; IT Consultant</strong></p>
   <p><strong>Enterprise Systems · ERP &amp; CRM · Backend &amp; Integration · Applied AI</strong></p>
   <p>I turn complex business processes into integrated software — from ERP-connected applications and decision-support systems to reliable AI workflows.</p>
   <p>
+    <a href="https://achrafmalki.dev"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME0xMiAyYTE1IDE1IDAgMCAxIDAgMjAgMTUgMTUgMCAwIDEgMC0yMFoiLz48L3N2Zz4%3D&amp;logoColor=white" alt="Portfolio — achrafmalki.dev" /></a>
+    <a href="https://www.linkedin.com/in/achraf-malki"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM2OS0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNhMi4wNjMgMi4wNjMgMCAxIDEgMC00LjEyNiAyLjA2MyAyLjA2MyAwIDAgMSAwIDQuMTI2ek0zLjU1NCA5aDMuNTY2djExLjQ1MkgzLjU1NFY5ek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTRDMjMuMjA1IDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yMDUgMCAyMi4yMjUgMHoiLz48L3N2Zz4%3D&amp;logoColor=white" alt="LinkedIn — Achraf Malki" /></a>
+    <a href="https://github.com/ashurafu04"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub — ashurafu04" /></a>
+    <a href="mailto:achrafmalki.eng@gmail.com"><img src="https://img.shields.io/badge/Email-B3261E?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email — achrafmalki.eng@gmail.com" /></a>
+  </p>
+  <p><a href="https://achrafmalki.dev">achrafmalki.dev</a> &nbsp;·&nbsp; <a href="mailto:achrafmalki.eng@gmail.com">achrafmalki.eng@gmail.com</a></p>
+  <p>
     <a href="https://www.credly.com/badges/5091a4e7-d65d-4e56-88fa-a4edde305661/linked_in?t=tpkhcb"><img src="https://img.shields.io/badge/SAP-Certified%20Joule%20Studio%20Developer-0070F2?style=flat-square&amp;logo=sap&amp;logoColor=white" alt="SAP Certified - Joule Studio Developer (C_JSD)" /></a>
     <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=5AFD796832F37D01BECB3FE71EF92C4E192D1297535504D6B26A1DE8007ABE99"><img src="https://img.shields.io/badge/Oracle-Certified%20Professional%20Java%20SE%2017-C74634?style=flat-square" alt="Oracle Certified Professional: Java SE 17 Developer" /></a>
   </p>
-  <p>
-    <a href="https://achrafmalki.dev">Portfolio</a> &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/achraf-malki">LinkedIn</a> &nbsp;·&nbsp;
-    <a href="mailto:achrafmalki.eng@gmail.com">Email</a>
-  </p>
   <p>Rabat, Morocco · EMSI Rabat, Class of 2027<br />
   <strong>Open to a final-year internship (PFE) from February 2027 with a long-term career perspective.</strong></p>
+  <p>
+    <a href="#selected-experience">Experience</a> &nbsp;·&nbsp;
+    <a href="#previzma--b2b-sales-intelligence">Previzma</a> &nbsp;·&nbsp;
+    <a href="#other-projects--independent-consulting">Other projects</a> &nbsp;·&nbsp;
+    <a href="#technical-expertise">Expertise</a> &nbsp;·&nbsp;
+    <a href="#github-activity">GitHub activity</a> &nbsp;·&nbsp;
+    <a href="#connect">Contact</a>
+  </p>
 </div>
 
 ---
@@ -111,6 +121,20 @@ ERP systems record transactions. Previzma turns sales history into forecasts, op
 
 The MVP uses a statistical forecasting baseline by default; LightGBM is an evaluated, gated alternative. Implementation details, limitations and ongoing hardening are documented in the repositories.
 
+## Other projects & independent consulting
+
+Beyond my enterprise engagements, I have built and explored products across tourism, mobile applications, commerce, education and financial services.
+
+| Project | Engineering focus |
+| --- | --- |
+| **Morocco Atlas Adventure** | Multilingual tourism website, SEO, deployment and client handover |
+| **Bnin** | Mobile product engineering, contextual AI and local-first user experience |
+| **SkillBridge** | Student opportunities platform, backend APIs and relational data modelling |
+| **Cashaura** | Java banking desktop application, object-oriented architecture and JDBC |
+| **Listo** | Classifieds platform, Django REST APIs and React |
+| **NomadAI** | AI-powered travel guide, MERN stack and LLM integration |
+| **Journeo** | Travel management platform, Django, relational modelling and collaborative development |
+
 ## Technical expertise
 
 | Domain | Platforms, tools & practices |
@@ -133,24 +157,31 @@ The MVP uses a statistical forecasting baseline by default; LightGBM is an evalu
 
 **Languages:** Arabic · French · English.
 
-<details>
-  <summary><strong>Other projects & GitHub activity</strong></summary>
-  <br />
-  <p>Independent client and product work includes <strong>Morocco Atlas Adventure</strong>, <strong>Bnin</strong> and <strong>SkillBridge</strong>. Earlier projects include Cashaura, Listo, NomadAI and Journeo.</p>
-  <p>Much of my professional engineering work is in private repositories. My public projects provide inspectable examples of my approach to architecture, integration and delivery.</p>
-  <p align="center">
-    <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,nodejs,dotnet,angular,react,nextjs,ts,postgres,redis,docker,aws,githubactions&amp;perline=15" alt="Selected engineering technologies" />
-  </p>
-  <p align="center">
-    <a href="https://github.com/ashurafu04"><img src="https://ghchart.rshah.org/2ea043/ashurafu04" alt="GitHub contribution activity" width="100%" /></a>
-  </p>
-</details>
+## GitHub activity
+
+Much of my professional work lives in private repositories. My public projects complement that experience with inspectable examples of how I approach architecture, integration and delivery.
+
+<p align="center">
+  <a href="https://github.com/ashurafu04"><img src="https://ghchart.rshah.org/2ea043/ashurafu04" alt="Achraf Malki — GitHub contribution activity over one year" width="100%" /></a>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,nodejs,dotnet,angular,react,nextjs,ts,postgres,redis,docker,aws,githubactions&amp;perline=15" alt="Selected engineering technologies" />
+</p>
 
 ---
 
+## Connect
+
+Open to enterprise consulting, software engineering, ERP/CRM integration and applied AI opportunities.
+
+| Channel | Contact |
+| --- | --- |
+| Portfolio | [achrafmalki.dev](https://achrafmalki.dev) |
+| LinkedIn | [Achraf Malki](https://www.linkedin.com/in/achraf-malki) |
+| Email | [achrafmalki.eng@gmail.com](mailto:achrafmalki.eng@gmail.com) |
+| GitHub | [@ashurafu04](https://github.com/ashurafu04) |
+
 <div align="center">
-  <strong>From business requirements to integrated enterprise systems.</strong><br />
-  <a href="https://achrafmalki.dev">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/achraf-malki">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:achrafmalki.eng@gmail.com">Get in touch</a>
+  <p><strong>From business requirements to integrated enterprise systems.</strong></p>
 </div>
