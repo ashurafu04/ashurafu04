@@ -2,8 +2,8 @@
   <img src="./malki-achraf.png" alt="Achraf Malki" width="100" />
   <h1>Achraf Malki</h1>
   <p><strong>Software Engineer &amp; IT Consultant</strong></p>
-  <p><strong>Enterprise Systems · ERP &amp; CRM · Backend &amp; Integration · Applied AI</strong></p>
-  <p>I turn complex business processes into integrated software — from ERP-connected applications and decision-support systems to reliable AI workflows.</p>
+  <p><strong>ERP &amp; CRM · Business Process · Cloud &amp; AI Integration</strong></p>
+  <p>I turn business requirements into integrated enterprise systems — working with management and operational teams from process analysis to software delivery. My experience combines ERP and CRM, backend architecture, cloud engineering and applied AI.</p>
   <p>
     <a href="https://achrafmalki.dev"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME0xMiAyYTE1IDE1IDAgMCAxIDAgMjAgMTUgMTUgMCAwIDEgMC0yMFoiLz48L3N2Zz4%3D&amp;logoColor=white" alt="Portfolio — achrafmalki.dev" /></a>
     <a href="https://www.linkedin.com/in/achraf-malki"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM2OS0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNhMi4wNjMgMi4wNjMgMCAxIDEgMC00LjEyNiAyLjA2MyAyLjA2MyAwIDAgMSAwIDQuMTI2ek0zLjU1NCA5aDMuNTY2djExLjQ1MkgzLjU1NFY5ek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTRDMjMuMjA1IDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yMDUgMCAyMi4yMjUgMHoiLz48L3N2Zz4%3D&amp;logoColor=white" alt="LinkedIn — Achraf Malki" /></a>
@@ -31,29 +31,34 @@
 
 ## Engineering in practice
 
-Four professional environments, one approach: understand the business, design the system, and own the delivery.
+From business-process analysis to architecture, implementation and handover, my work spans enterprise applications, industrial commerce, decision support and AI-enabled products.
 
 | Environment | What I built or contributed to |
 | --- | --- |
 | **Nortis Studio / MAGMA** | Engineering ownership of a multi-tenant B2B AI platform and concurrent workflow orchestration |
 | **Chamiong** | Industrial digital transformation, live multilingual website and headless Odoo B2B portal |
 | **DXC Technology** | Operational decision-support system, business applications and production reporting diagnostics |
+| **QODEEP** | Independent architecture consulting, enterprise integration and digital products |
+| **Previzma** | Public B2B sales intelligence platform with decoupled forecasting |
 | **SGG — Kingdom of Morocco** | ERP implementation, process modelling, custom modules and team coordination |
 
 ## Selected experience
+
+Business challenges, engineering decisions and delivered outcomes.
 
 ### Nortis Studio · MAGMA
 
 <img src="./nortis-logo.png" alt="Nortis Studio" height="30" align="right" />
 
 **Software Engineer — AI & Cloud Architecture**  
+Enterprise AI orchestration and output validation  
 Belgium · Freelance · 2026
 
 Took engineering ownership of a B2B intelligence platform where concurrent AI workflows must be reliable, repeatable and traceable.
 
-- **Orchestration:** designed the worker-based execution model, state management, retry handling and strict idempotency rules.
+- **Orchestration:** architected the Portier/Worker execution model for concurrent workflows, including state management, retry handling and strict idempotency.
 - **AI reliability:** engineered retrieval pipelines, adaptive prompting, structured-output validation and hallucination mitigation.
-- **Data governance:** implemented tenant isolation, PostgreSQL Row Level Security, auditable operations and privacy-focused data lifecycle controls.
+- **Data governance:** implemented tenant isolation, PostgreSQL Row Level Security, an immutable audit trail and a privacy-focused Zero PII data lifecycle.
 - **Delivery:** brought backend services, workflow automation, AI integrations and cloud deployment together as a coherent platform.
 
 `FastAPI` · `Node.js` · `PostgreSQL` · `pgvector` · `n8n` · `LLMs` · `RAG`
@@ -63,6 +68,7 @@ Took engineering ownership of a B2B intelligence platform where concurrent AI wo
 <img src="./chamiong-corp.png" alt="Chamiong" height="38" align="right" />
 
 **Software Engineer — Headless ERP & B2B Integration**  
+Industrial commerce and ERP decoupling  
 Morocco · Freelance · 2025–2026
 
 Led the technical implementation of a digital architecture connecting an industrial company's customer-facing channels to its existing Odoo ERP.
@@ -79,6 +85,7 @@ Led the technical implementation of a digital architecture connecting an industr
 <img src="./logo-dxc.png" alt="DXC Technology" height="36" align="right" />
 
 **Engineering Intern — Business Intelligence & Business Applications**  
+Operational decision support for RUN teams  
 Insurance Service Line / RUN · July–September 2026
 
 Designed and delivered a competency-coverage management system for operational teams, from source data to management decision support.
@@ -89,6 +96,19 @@ Designed and delivered a competency-coverage management system for operational t
 - **Knowledge transfer:** documented indicators, business rules and operating procedures for ongoing maintenance.
 
 `Power BI` · `DAX` · `Power Query` · `Power Apps` · `Dataverse`
+
+### QODEEP — Independent consulting & digital products
+
+**Independent Software Engineer & IT Consultant**  
+2025–present
+
+Through [QODEEP Systems](https://qodeep.com), I focus on business-led digitalisation, bespoke applications and enterprise integration.
+
+- **Architecture & integration:** design API-connected applications, ERP extensions and reliable backend services around existing business systems.
+- **AI & automation:** build contextual AI workflows and automation for business operations.
+- **Consulting & delivery:** analyse requirements, evaluate existing systems, define technical solutions and support deployment and client handover.
+
+QODEEP is my independent consulting initiative; the professional engagements and product work presented here illustrate the experience behind it, rather than additional claims of client delivery.
 
 ### General Secretariat of the Government of Morocco (SGG)
 
@@ -139,21 +159,35 @@ Beyond my enterprise engagements, I have built and explored products across tour
 
 | Domain | Platforms, tools & practices |
 | --- | --- |
-| **Enterprise systems** | Odoo implementation and integration · SAP Joule Studio / BTP (certified track) · SAP S/4HANA, Salesforce and HubSpot platform knowledge |
-| **Business & consulting** | Business analysis · BPMN · UML · Gap analysis · Functional and technical specifications |
-| **Backend & integration** | Java · Spring Boot · Python · FastAPI · Node.js · Django · REST · JSON-RPC · Microservices |
-| **Data & BI** | PostgreSQL · Oracle / PL/SQL · SQL Server · Redis · pgvector · Power BI · Power Platform |
-| **Frontend & mobile** | TypeScript · Angular · React · Next.js · React Native |
-| **AI, cloud & delivery** | LLMs · RAG · Agentic workflows · n8n · AWS · Docker · GitHub Actions · CI/CD |
-| **Architecture & security** | Multi-tenancy · RBAC · Row Level Security · Idempotency · Auditability · Data modelling |
+| **ERP, CRM & systems integration** | Odoo technical and functional implementation · SAP S/4HANA business processes · SAP Joule Studio (certified) and BTP · Salesforce · HubSpot · Headless ERP · REST / JSON-RPC |
+| **Business processes & consulting** | Business analysis · BPMN · UML · Gap analysis · Functional and technical specifications · Process automation |
+| **Backend engineering** | Java · Spring Boot · Python · FastAPI · Node.js / Express · C# / ASP.NET Core · Django · Laravel · Spring Security · JWT / RBAC · Microservices |
+| **Business applications & analytics** | Power Apps · Dataverse · Power BI · DAX · Power Query |
+| **Frontend & mobile** | Angular · React / Next.js · TypeScript · React Native / Expo · Sanity CMS · Multilingual / RTL interfaces |
+| **Platform, data & applied AI** | PostgreSQL · Oracle / PL/SQL · SQL Server · Redis · pgvector · Docker · GitHub Actions / CI/CD · AWS · Linux · LLM / RAG · n8n · ML evaluation / LightGBM |
+| **Architecture & governance** | Multi-tenancy · Row Level Security · Idempotency · Auditability · Data modelling |
+
+Odoo is my established hands-on ERP implementation platform. My SAP certification covers Joule Studio; my S/4HANA process knowledge and Salesforce/HubSpot experience complement it without implying production SAP or Salesforce implementation expertise.
 
 ## Certifications & education
 
-- **[SAP Certified - Joule Studio Developer (C_JSD)](https://www.credly.com/badges/5091a4e7-d65d-4e56-88fa-a4edde305661/linked_in?t=tpkhcb)** — SAP · December 2026
-- **[Oracle Certified Professional: Java SE 17 Developer](https://catalog-education.oracle.com/ords/certview/sharebadge?id=5AFD796832F37D01BECB3FE71EF92C4E192D1297535504D6B26A1DE8007ABE99)** — Oracle
+- **[SAP Certified - Joule Studio Developer (C_JSD)](https://www.credly.com/badges/5091a4e7-d65d-4e56-88fa-a4edde305661/linked_in?t=tpkhcb)** — SAP · Issued December 5, 2026 · Valid until December 6, 2027
+- **[Oracle Certified Professional: Java SE 17 Developer](https://catalog-education.oracle.com/ords/certview/sharebadge?id=5AFD796832F37D01BECB3FE71EF92C4E192D1297535504D6B26A1DE8007ABE99)** — Oracle · August 2026
 - **Engineering degree — Computer Science & Networks / Digital Systems**, EMSI Rabat · 2022–2027 (expected)
 
-**Additional training:** AWS Cloud Technical Essentials · HarvardX CS50 · Agile project management · React Native · Python · Node.js/Express.
+**Selected continuous learning** (separate from professional certifications):
+
+| Provider | Learning credential |
+| --- | --- |
+| SAP | SAP Professional Fundamentals — S/4HANA and business processes |
+| AWS | Cloud Technical Essentials |
+| Google | Agile Project Management |
+| Harvard / CS50 | CS50x · Introduction to Databases with SQL |
+| Meta | React Native Specialization · React Basics · Programming with JavaScript |
+| IBM | Python for Data Science, AI & Development · Developing Back-End Apps with Node.js & Express |
+| HKUST | Software Design & Project Management |
+| EPFL · Johns Hopkins · University of Michigan | Object-Oriented Programming (C++) · The Unix Workbench · Interactivity with JavaScript |
+| Board Infinity | Mastering Laravel Framework & PHP |
 
 **Languages:** Arabic · French · English.
 
@@ -173,7 +207,7 @@ Much of my professional work lives in private repositories. My public projects c
 
 ## Connect
 
-Open to enterprise consulting, software engineering, ERP/CRM integration and applied AI opportunities.
+Open to enterprise consulting, ERP/CRM integration, software engineering and cloud & AI integration opportunities.
 
 | Channel | Contact |
 | --- | --- |
@@ -183,5 +217,5 @@ Open to enterprise consulting, software engineering, ERP/CRM integration and app
 | GitHub | [@ashurafu04](https://github.com/ashurafu04) |
 
 <div align="center">
-  <p><strong>From business requirements to integrated enterprise systems.</strong></p>
+  <p><strong>Business processes. Enterprise systems. Engineering delivery.</strong></p>
 </div>
